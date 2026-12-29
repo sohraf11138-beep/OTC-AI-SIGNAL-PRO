@@ -1,5 +1,32 @@
 # OTC-AI-SIGNAL-PRO
-Quotex OTC AI Signal Dashboard
+OTC AI Signal Dashboard
+
+This repository includes a Telegram signal bot that analyzes public
+1-minute Binance market candles with EMA 9/21 and RSI 14 indicators.
+
+It does not claim to provide verified Quotex OTC data and does not execute
+trades. The bot is an educational analysis tool, not investment advice.
+
+## Telegram bot
+
+1. Create a bot with `@BotFather` and copy its token.
+2. Install dependencies:
+
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+
+3. Export your token and start the bot:
+
+   ```bash
+   export TELEGRAM_BOT_TOKEN="your_token"
+   python bot.py
+   ```
+
+4. In Telegram, use:
+   - `/signal BTCUSDT`
+   - `/scan`
+   - `/help`
 <!DOCTYPE html>
 <html lang="bn">
 <head>
